@@ -1,0 +1,106 @@
+/* Default styles (desktop first) */
+
+/* Large devices (Desktops, >1200px) */
+@media (min-width: 1200px) {
+  /* Your CSS here */
+}
+
+/* Medium devices (Laptops/Tablets, 992px to 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  /* Your CSS here */
+}
+
+/* Small devices (Tablets, 768px to 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  /* Your CSS here */
+}
+
+/* Extra small devices (Mobiles, 576px to 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+    .HeroSection{
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+   
+    padding-top: 95px;
+       background-color: #111;
+    background-image: linear-gradient(
+      120deg,
+      transparent 0%,
+      rgba(51, 3, 164, 0.3) 50%,
+      transparent 100%
+    );
+    
+    background-size: 200% 200%;
+    animation: shine 3s linear infinite;
+    }
+
+
+    .heroSecLeft{
+    width: 90%;
+    font-family:Arial, sans-serif;
+    font-size:30px;
+   
+    
+    
+   
+    
+}
+.heroSecLeft h1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0%;
+  margin-left: -50px;
+}
+
+
+
+.form-container {
+      width: 100%;
+      margin: auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin-left: 10px;
+      margin-top: 30px;
+    }
+
+.form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+ .form-group textarea {
+      resize: vertical;
+      min-height: 200px;
+    }
+
+.submit-btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background-color: #5d2a89;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      border-radius: 20px;
+      
+    }
+
+
+
+}
+
+/* Very small devices (Small phones, <576px) */
+@media (max-width: 575px) {
+  /* Your CSS here */
+}

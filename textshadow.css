@@ -1,0 +1,17 @@
+.container{
+    background-color: beige;
+    height: 650px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    background-color: rgb(243, 248, 201);
+    width: 350px;
+    height: 350px;
+    border:1px solid brown;
+    margin: 5px;
+    padding: 5px;
+    box-shadow: inset 10px 15px 10px rgb(160, 134, 134), 15px 8px 10px rgb(131, 192, 131);
+}
